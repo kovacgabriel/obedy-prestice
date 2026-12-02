@@ -282,6 +282,76 @@
      "price": 150
     }
    ]
+  },
+  "2026-12-01": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "250ml Slepičí vývar s tarhoňou",
+     "price": 35
+    },
+    {
+     "type": "main",
+     "name": "300g Segedínský guláš, kynuté knedlíky",
+     "price": 150
+    }
+   ]
+  },
+  "2026-12-02": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "250ml Zeleninový vývar s máslovými krupicovými noky",
+     "price": 35
+    },
+    {
+     "type": "main",
+     "name": "300g Kuřecí plátek se šunkou a sýrem, rýže",
+     "price": 155
+    }
+   ]
+  },
+  "2026-12-03": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "250ml Frankfurtská polévka",
+     "price": 35
+    },
+    {
+     "type": "main",
+     "name": "300g Čočka s uzeninou, vajíčkem a domácím rozpekem",
+     "price": 150
+    }
+   ]
+  },
+  "2026-12-04": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "250ml Slepičí vývar se strouháním",
+     "price": 35
+    },
+    {
+     "type": "main",
+     "name": "300g Vařený špenát, pečená krkovice, bramborové knedlíky",
+     "price": 155
+    }
+   ]
+  },
+  "2026-12-05": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "250ml Kmínová polévka",
+     "price": 35
+    },
+    {
+     "type": "main",
+     "name": "300g Katův šleh, hranolky",
+     "price": 150
+    }
+   ]
   }
  }
 }

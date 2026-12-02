@@ -791,6 +791,201 @@
      "price": 185
     }
    ]
+  },
+  "2026-11-30": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "Čočková s párkem",
+     "price": 45
+    },
+    {
+     "type": "main",
+     "name": "150g Hovězí STROGANOFF / jasmínová rýže",
+     "price": 175
+    },
+    {
+     "type": "main",
+     "name": "150g Kuřecí nudličky v hořčičné omáčce / bramborové krokety",
+     "price": 175
+    },
+    {
+     "type": "main",
+     "name": "3ks Plněné bramborové knedlíky uzeným masem / kyselé zelí",
+     "price": 169
+    },
+    {
+     "type": "main",
+     "name": "180g Grilovaný filet z lososa / máslová bramborová kaše / fresh salátek s čerstvou zeleninou",
+     "price": 185
+    },
+    {
+     "type": "weekly",
+     "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
+     "price": 165
+    },
+    {
+     "type": "weekly",
+     "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
+     "price": 165
+    }
+   ]
+  },
+  "2026-12-01": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "Vývar z uzených žeber s bramborem / kroupami / kořenová zelenina",
+     "price": 45
+    },
+    {
+     "type": "main",
+     "name": "150g Hovězí maso v křenové omáčce / variace knedlíků",
+     "price": 175
+    },
+    {
+     "type": "main",
+     "name": "150g Smažený holandský řízek / bramborová kaše / kyselá okurka",
+     "price": 169
+    },
+    {
+     "type": "main",
+     "name": "1ks Zapečená pšeničná tortilla s křupavým kuřecím prsem pečeným v trojobalu / čerstvá zelenina / česnekový dip / hranolky",
+     "price": 179
+    },
+    {
+     "type": "main",
+     "name": "350g Špagety CARBONARA / žloutek, pancetta, parmezán / čerstvá petrželka",
+     "price": 165
+    },
+    {
+     "type": "weekly",
+     "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
+     "price": 165
+    },
+    {
+     "type": "weekly",
+     "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
+     "price": 165
+    }
+   ]
+  },
+  "2026-12-02": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "Česnečka s chlebovými krutony a sýrem",
+     "price": 35
+    },
+    {
+     "type": "main",
+     "name": "1ks Španělský ptáček / houskový knedlík X rýže",
+     "price": 179
+    },
+    {
+     "type": "main",
+     "name": "150g Smažené rybí filé s citrónem / máslová bramborová kaše / okurkový salát",
+     "price": 169
+    },
+    {
+     "type": "main",
+     "name": "150g Kuřecí ONDRÁŠ / salát z kyselého zelí",
+     "price": 175
+    },
+    {
+     "type": "main",
+     "name": "350g Zapečené bramborové noky s nudličkami z vepřové panenky / hříbkovou omáčkou / sýrem",
+     "price": 175
+    },
+    {
+     "type": "weekly",
+     "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
+     "price": 165
+    },
+    {
+     "type": "weekly",
+     "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
+     "price": 165
+    }
+   ]
+  },
+  "2026-12-03": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "Dršťková",
+     "price": 45
+    },
+    {
+     "type": "main",
+     "name": "200g Vepřová líčka na červeném víně / bramborovo-celerové pyré",
+     "price": 175
+    },
+    {
+     "type": "main",
+     "name": "180g Pikantní vepřová jatýrka / jasmínová rýže",
+     "price": 165
+    },
+    {
+     "type": "main",
+     "name": "1ks Pečené králičí stehno / špenát / bramborový knedlík",
+     "price": 175
+    },
+    {
+     "type": "main",
+     "name": "350g Tagliatelle s grilovanou sezónní zeleninou / filírované kuřecí prso",
+     "price": 175
+    },
+    {
+     "type": "weekly",
+     "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
+     "price": 165
+    },
+    {
+     "type": "weekly",
+     "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
+     "price": 165
+    }
+   ]
+  },
+  "2026-12-04": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "Hovězí vývar s masem / vaječnými nudlemi / kořenová zelenina",
+     "price": 45
+    },
+    {
+     "type": "main",
+     "name": "200g Staročeská bašta / kedlubnové zelí / houskový knedlík",
+     "price": 175
+    },
+    {
+     "type": "main",
+     "name": "150g Variace smažených řízečků / mačkaný brambor s máslem / řecký salátek",
+     "price": 175
+    },
+    {
+     "type": "main",
+     "name": "1ks Špíz z vepřové panenky / hranolky / pepřová omáčka",
+     "price": 179
+    },
+    {
+     "type": "main",
+     "name": "150g Kuřecí KUNG PAO / jasmínová rýže",
+     "price": 169
+    },
+    {
+     "type": "weekly",
+     "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
+     "price": 165
+    },
+    {
+     "type": "weekly",
+     "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
+     "price": 165
+    }
+   ]
   }
  }
 }
