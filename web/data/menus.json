@@ -1,102 +1,30 @@
 {
- "generatedAt": "2026-12-04T16:51:03.428Z",
+ "generatedAt": "2026-12-07T21:41:51.417Z",
  "restaurants": [
   {
    "id": "preskovo",
    "sourceUrl": "https://tadyjepreskovo.cz/",
-   "fetchedAt": "2026-12-04T16:51:03.428Z",
+   "fetchedAt": "2026-12-07T21:41:51.417Z",
    "status": "ok",
-   "lastOkAt": "2026-12-04T16:51:03.428Z",
+   "lastOkAt": "2026-12-07T21:41:51.417Z",
    "days": {
-    "2026-11-30": {
+    "2026-12-07": {
      "items": [
       {
        "type": "soup",
-       "name": "Thajská polévka Tom Yum s kuřecím masem, zeleninou, limetkou a čerstvým koriandrem, rýžové nudle",
+       "name": "Francouzská cibulačka z karamelizované cibule na bílém víně, zapečený sýrový toust",
        "price": 59,
        "allergens": [
-        "2",
-        "4",
-        "6"
-       ],
-       "tags": [
-        "bezlepkové"
-       ]
-      },
-      {
-       "type": "main",
-       "name": "Šťavnaté kuřecí prso z grilu, bramborovo-mrkvové pyré, zelené fazolky na másle, silná masová šťáva",
-       "price": 179,
-       "allergens": [
-        "7",
-        "9"
-       ],
-       "tags": [
-        "bezlepkové"
-       ]
-      },
-      {
-       "type": "main",
-       "name": "BURGER s trhaným vepřovým masem, čedarem a listovým salátem, jalapeño majonéza, smažené bramborové hranolky",
-       "price": 195,
-       "allergens": [
         "1",
-        "3",
-        "7"
-       ],
-       "tags": []
-      },
-      {
-       "type": "main",
-       "name": "Čočka na kyselo se sázeným vejcem a restovanou cibulkou, nakládaná okurka",
-       "price": 159,
-       "allergens": [
-        "7"
-       ],
-       "tags": [
-        "bezlepkové"
-       ]
-      },
-      {
-       "type": "main",
-       "name": "Grilovaný RUMP STEAK, grilovaná zelenina, omáčka demi-glace",
-       "price": 259,
-       "allergens": [
+        "7",
         "9",
         "12"
        ],
-       "tags": [
-        "bezlepkové"
-       ]
-      },
-      {
-       "type": "main",
-       "name": "Obalovaný smažený filet z bílé tresky, smetanová bramborová kaše, malý rajčatový salát",
-       "price": 195,
-       "allergens": [
-        "1",
-        "3",
-        "4",
-        "7"
-       ],
-       "tags": []
-      }
-     ]
-    },
-    "2026-12-01": {
-     "items": [
-      {
-       "type": "soup",
-       "name": "Gulášová polévka s hovězím masem, brambory a majoránkou",
-       "price": 65,
-       "allergens": [
-        "1"
-       ],
        "tags": []
       },
       {
        "type": "main",
-       "name": "Pomalu tažený hovězí krk na slanině, silná masová omáčka, houskové knedlíky",
+       "name": "Hovězí pečeně s rajskou omáčkou, houskové knedlíky",
        "price": 195,
        "allergens": [
         "1",
@@ -108,10 +36,22 @@
       },
       {
        "type": "main",
-       "name": "Grilované medailonky z panenky, smetanovo-houbová omáčka americké brambory",
+       "name": "Grilovaná vepřová panenka s hořčičnou omáčkou, šťouchané brambory s jarní cibulkou",
        "price": 189,
        "allergens": [
         "7",
+        "10"
+       ],
+       "tags": [
+        "bezlepkové"
+       ]
+      },
+      {
+       "type": "main",
+       "name": "Dýňové risotto s trhanou mozzarellou",
+       "price": 169,
+       "allergens": [
+        "7",
         "9"
        ],
        "tags": [
@@ -120,7 +60,67 @@
       },
       {
        "type": "main",
-       "name": "Domácí bramborové noky s krémovou omáčkou Quattro Formaggi, výhonky mladého hrášku",
+       "name": "Grilovaný steak z lososa, mrkvové pyré, bylinková omáčka, máslový hrášek",
+       "price": 259,
+       "allergens": [
+        "4",
+        "7"
+       ],
+       "tags": [
+        "bezlepkové"
+       ]
+      },
+      {
+       "type": "main",
+       "name": "Kuřecí medailonky se sýrovou omáčkou, smažené bramborové spirály",
+       "price": 189,
+       "allergens": [
+        "7"
+       ],
+       "tags": [
+        "bezlepkové"
+       ]
+      }
+     ]
+    },
+    "2026-12-08": {
+     "items": [
+      {
+       "type": "soup",
+       "name": "Slovenská kapustnica s uzeným masem, klobásou a houbami",
+       "price": 59,
+       "allergens": [
+        "9"
+       ],
+       "tags": [
+        "bezlepkové"
+       ]
+      },
+      {
+       "type": "main",
+       "name": "Grilovaná krkovička s omáčkou z pečeného česneku, gratinované brambory, cibulové čatní",
+       "price": 185,
+       "allergens": [
+        "7"
+       ],
+       "tags": [
+        "bezlepkové"
+       ]
+      },
+      {
+       "type": "main",
+       "name": "Restované kuřecí nudličky v omáčce teriyaki s křupavou zeleninou a sezamem, dušená jasmínová rýže",
+       "price": 179,
+       "allergens": [
+        "1",
+        "6",
+        "11"
+       ],
+       "tags": []
+      },
+      {
+       "type": "main",
+       "name": "Smažená vejce s citronovo-koprovou omáčkou, brambory konfitované v másle",
        "price": 169,
        "allergens": [
         "1",
@@ -131,9 +131,62 @@
       },
       {
        "type": "main",
-       "name": "Grilovaný RUMP STEAK, grilovaná zelenina, omáčka demi-glace",
+       "name": "Grilovaný steak z lososa, mrkvové pyré, bylinková omáčka, máslový hrášek",
        "price": 259,
        "allergens": [
+        "4",
+        "7"
+       ],
+       "tags": [
+        "bezlepkové"
+       ]
+      },
+      {
+       "type": "main",
+       "name": "Kuřecí medailonky se sýrovou omáčkou, smažené bramborové spirály",
+       "price": 189,
+       "allergens": [
+        "7"
+       ],
+       "tags": [
+        "bezlepkové"
+       ]
+      }
+     ]
+    },
+    "2026-12-09": {
+     "items": [
+      {
+       "type": "soup",
+       "name": "Drůbeží vývar se šunkovým svítkem a kořenovou zeleninou",
+       "price": 59,
+       "allergens": [
+        "1",
+        "3",
+        "7",
+        "9"
+       ],
+       "tags": []
+      },
+      {
+       "type": "main",
+       "name": "Caesar BURGER s grilovaným kuřecím masem, římským salátem, parmazánem a slaninovou majonézou, bramborové hranolky",
+       "price": 185,
+       "allergens": [
+        "1",
+        "3",
+        "7",
+        "10",
+        "11"
+       ],
+       "tags": []
+      },
+      {
+       "type": "main",
+       "name": "Pomalu tažená vepřová líčka na červeném víně s máslovou zeleninou, smetanová bramborová kaše",
+       "price": 189,
+       "allergens": [
+        "7",
         "9",
         "12"
        ],
@@ -143,56 +196,7 @@
       },
       {
        "type": "main",
-       "name": "Obalovaný smažený filet z bílé tresky, smetanová bramborová kaše, malý rajčatový salát",
-       "price": 195,
-       "allergens": [
-        "1",
-        "3",
-        "4",
-        "7"
-       ],
-       "tags": []
-      }
-     ]
-    },
-    "2026-12-02": {
-     "items": [
-      {
-       "type": "soup",
-       "name": "Česnečka s uzeným masem, brambory a strouhaným sýrem, chlebové krutony",
-       "price": 59,
-       "allergens": [
-        "1",
-        "7",
-        "9"
-       ],
-       "tags": []
-      },
-      {
-       "type": "main",
-       "name": "Grilovaná krkovička z plemene DUROC, máslová kukuřice, pečené brambory, šťáva z výpeku, pažitkový dip",
-       "price": 189,
-       "allergens": [
-        "7"
-       ],
-       "tags": [
-        "bezlepkové"
-       ]
-      },
-      {
-       "type": "main",
-       "name": "Kuřecí nudličky ve smetanové omáčce s restovanou zeleninou, smažené bramborové krokety",
-       "price": 179,
-       "allergens": [
-        "1",
-        "3",
-        "7"
-       ],
-       "tags": []
-      },
-      {
-       "type": "main",
-       "name": "Zapečené palačinky plněné švestkovými povidly, šlehačka a moučkový cukr",
+       "name": "Kynuté švestkové knedlíky sypané strouhaným tvarohem a cukrem, rozpuštěné máslo",
        "price": 165,
        "allergens": [
         "1",
@@ -203,11 +207,11 @@
       },
       {
        "type": "main",
-       "name": "Grilovaný RUMP STEAK, grilovaná zelenina, omáčka demi-glace",
+       "name": "Grilovaný steak z lososa, mrkvové pyré, bylinková omáčka, máslový hrášek",
        "price": 259,
        "allergens": [
-        "9",
-        "12"
+        "4",
+        "7"
        ],
        "tags": [
         "bezlepkové"
@@ -215,72 +219,70 @@
       },
       {
        "type": "main",
-       "name": "Obalovaný smažený filet z bílé tresky, smetanová bramborová kaše, malý rajčatový salát",
-       "price": 195,
+       "name": "Kuřecí medailonky se sýrovou omáčkou, smažené bramborové spirály",
+       "price": 189,
        "allergens": [
-        "1",
-        "3",
-        "4",
         "7"
        ],
-       "tags": []
+       "tags": [
+        "bezlepkové"
+       ]
       }
      ]
     },
-    "2026-12-03": {
+    "2026-12-10": {
      "items": [
       {
        "type": "soup",
-       "name": "Hráškový krém s pečivovými krutony",
-       "price": 55,
+       "name": "Fazolová polévka s klobásou chorizo",
+       "price": 59,
        "allergens": [
-        "1",
-        "7"
+        "9"
        ],
-       "tags": []
+       "tags": [
+        "bezlepkové"
+       ]
       },
       {
        "type": "main",
-       "name": "Zapečená tortilla s kuřecími stripsy v cornflakes a listovým salátem, batátové hranolky, francouzský dresink",
+       "name": "Grilovaný špíz z vepřové panenky se slaninou, červenou cibulí a paprikou, opečené brambory, masová šťáva",
+       "price": 189,
+       "allergens": [
+        "9"
+       ],
+       "tags": [
+        "bezlepkové"
+       ]
+      },
+      {
+       "type": "main",
+       "name": "Smažené obalované kuřecí řízečky, vídeňský bramborový salát, citron",
        "price": 179,
        "allergens": [
         "1",
         "3",
+        "7",
         "10"
        ],
        "tags": []
       },
       {
        "type": "main",
-       "name": "Pomalu pečené králičí stehno, omáčka z dijonské hořčice, mačkané brambory s jarní cibulkou",
-       "price": 189,
-       "allergens": [
-        "7",
-        "9",
-        "10"
-       ],
-       "tags": [
-        "bezlepkové"
-       ]
-      },
-      {
-       "type": "main",
-       "name": "Špagety alla puttanesca s rajčaty, černými olivami, kapary, ančovičkami a česnekem, čerstvá petrželka",
+       "name": "Pappardelle all’amatriciana s rajčatovou omáčkou, restovanou slaninou, chilli a parmazánem",
        "price": 169,
        "allergens": [
         "1",
-        "3",
-        "4"
+        "3"
        ],
        "tags": []
       },
       {
        "type": "main",
-       "name": "Grilovaný RUMP STEAK, grilovaná zelenina, omáčka demi-glace",
+       "name": "Grilovaný steak z lososa, mrkvové pyré, bylinková omáčka, máslový hrášek",
        "price": 259,
        "allergens": [
-        "9",
-        "12"
+        "4",
+        "7"
        ],
        "tags": [
         "bezlepkové"
@@ -288,47 +290,43 @@
       },
       {
        "type": "main",
-       "name": "Obalovaný smažený filet z bílé tresky, smetanová bramborová kaše, malý rajčatový salát",
-       "price": 195,
+       "name": "Kuřecí medailonky se sýrovou omáčkou, smažené bramborové spirály",
+       "price": 189,
        "allergens": [
-        "1",
-        "3",
-        "4",
         "7"
        ],
-       "tags": []
+       "tags": [
+        "bezlepkové"
+       ]
       }
      ]
     },
-    "2026-12-04": {
+    "2026-12-11": {
      "items": [
       {
        "type": "soup",
-       "name": "Hovězí vývar s játrovými knedlíčky a kořenovou zeleninou, vaječné nudle",
-       "price": 65,
+       "name": "Brokolicový krém s máslovými krutony",
+       "price": 55,
        "allergens": [
         "1",
-        "3",
         "9"
        ],
        "tags": []
       },
       {
        "type": "main",
-       "name": "Grilovaná vepřová panenka, bramborovo-celerové pyré, máslová karotka, omáčka demi-glace",
-       "price": 195,
+       "name": "Vepřové výpečky s dušeným bílým zelím, bramborové knedlíky",
+       "price": 185,
        "allergens": [
-        "7",
-        "9",
-        "12"
+        "1",
+        "3",
+        "7"
        ],
-       "tags": [
-        "bezlepkové"
-       ]
+       "tags": []
       },
       {
        "type": "main",
-       "name": "Indické butter chicken v krémové rajčatovo-máslové omáčce s aromatickým indickým kořením, dušená rýže basmati",
+       "name": "Grilovaný kuřecí steak tandoori, dušená rýže basmati, jogurtový dip s okurkou a mátou",
        "price": 179,
        "allergens": [
         "7"
@@ -339,7 +337,7 @@
       },
       {
        "type": "main",
-       "name": "Smažený obalovaný hermelín, vařené brambory s máslem a pažitkou, brusinková majonéza",
+       "name": "Smažený obalovaný sýrový špíz z goudy, uzeného sýra a hermelínu, vařené brambory, domácí tatarská omáčka",
        "price": 175,
        "allergens": [
         "1",
@@ -351,11 +349,11 @@
       },
       {
        "type": "main",
-       "name": "Grilovaný RUMP STEAK, grilovaná zelenina, omáčka demi-glace",
+       "name": "Grilovaný steak z lososa, mrkvové pyré, bylinková omáčka, máslový hrášek",
        "price": 259,
        "allergens": [
-        "9",
-        "12"
+        "4",
+        "7"
        ],
        "tags": [
         "bezlepkové"
@@ -363,15 +361,14 @@
       },
       {
        "type": "main",
-       "name": "Obalovaný smažený filet z bílé tresky, smetanová bramborová kaše, malý rajčatový salát",
-       "price": 195,
+       "name": "Kuřecí medailonky se sýrovou omáčkou, smažené bramborové spirály",
+       "price": 189,
        "allergens": [
-        "1",
-        "3",
-        "4",
         "7"
        ],
-       "tags": []
+       "tags": [
+        "bezlepkové"
+       ]
       }
      ]
     }
@@ -380,204 +377,49 @@
   {
    "id": "crossroad",
    "sourceUrl": "https://crossroadrestaurant.cz/",
-   "fetchedAt": "2026-12-04T16:51:03.428Z",
+   "fetchedAt": "2026-12-07T21:41:51.417Z",
    "status": "ok",
-   "lastOkAt": "2026-12-04T16:51:03.428Z",
+   "lastOkAt": "2026-12-07T21:41:51.417Z",
    "days": {
-    "2026-11-30": {
-     "items": [
-      {
-       "type": "soup",
-       "name": "Čočková s párkem",
-       "price": 45
-      },
-      {
-       "type": "main",
-       "name": "150g Hovězí STROGANOFF / jasmínová rýže",
-       "price": 175
-      },
-      {
-       "type": "main",
-       "name": "150g Kuřecí nudličky v hořčičné omáčce / bramborové krokety",
-       "price": 175
-      },
-      {
-       "type": "main",
-       "name": "3ks Plněné bramborové knedlíky uzeným masem / kyselé zelí",
-       "price": 169
-      },
-      {
-       "type": "main",
-       "name": "180g Grilovaný filet z lososa / máslová bramborová kaše / fresh salátek s čerstvou zeleninou",
-       "price": 185
-      },
-      {
-       "type": "weekly",
-       "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
-       "price": 165
-      },
-      {
-       "type": "weekly",
-       "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
-       "price": 165
-      }
-     ]
+    "2026-12-07": {
+     "items": [],
+     "images": [
+      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-06-223239.png",
+      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-06-223709.png"
+     ],
+     "imageOnly": true
     },
-    "2026-12-01": {
-     "items": [
-      {
-       "type": "soup",
-       "name": "Vývar z uzených žeber s bramborem / kroupami / kořenová zelenina",
-       "price": 45
-      },
-      {
-       "type": "main",
-       "name": "150g Hovězí maso v křenové omáčce / variace knedlíků",
-       "price": 175
-      },
-      {
-       "type": "main",
-       "name": "150g Smažený holandský řízek / bramborová kaše / kyselá okurka",
-       "price": 169
-      },
-      {
-       "type": "main",
-       "name": "1ks Zapečená pšeničná tortilla s křupavým kuřecím prsem pečeným v trojobalu / čerstvá zelenina / česnekový dip / hranolky",
-       "price": 179
-      },
-      {
-       "type": "main",
-       "name": "350g Špagety CARBONARA / žloutek, pancetta, parmezán / čerstvá petrželka",
-       "price": 165
-      },
-      {
-       "type": "weekly",
-       "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
-       "price": 165
-      },
-      {
-       "type": "weekly",
-       "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
-       "price": 165
-      }
-     ]
+    "2026-12-08": {
+     "items": [],
+     "images": [
+      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-06-223308.png",
+      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-06-223709.png"
+     ],
+     "imageOnly": true
     },
-    "2026-12-02": {
-     "items": [
-      {
-       "type": "soup",
-       "name": "Česnečka s chlebovými krutony a sýrem",
-       "price": 35
-      },
-      {
-       "type": "main",
-       "name": "1ks Španělský ptáček / houskový knedlík X rýže",
-       "price": 179
-      },
-      {
-       "type": "main",
-       "name": "150g Smažené rybí filé s citrónem / máslová bramborová kaše / okurkový salát",
-       "price": 169
-      },
-      {
-       "type": "main",
-       "name": "150g Kuřecí ONDRÁŠ / salát z kyselého zelí",
-       "price": 175
-      },
-      {
-       "type": "main",
-       "name": "350g Zapečené bramborové noky s nudličkami z vepřové panenky / hříbkovou omáčkou / sýrem",
-       "price": 175
-      },
-      {
-       "type": "weekly",
-       "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
-       "price": 165
-      },
-      {
-       "type": "weekly",
-       "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
-       "price": 165
-      }
-     ]
+    "2026-12-09": {
+     "items": [],
+     "images": [
+      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-06-223318.png",
+      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-06-223709.png"
+     ],
+     "imageOnly": true
     },
-    "2026-12-03": {
-     "items": [
-      {
-       "type": "soup",
-       "name": "Dršťková",
-       "price": 45
-      },
-      {
-       "type": "main",
-       "name": "200g Vepřová líčka na červeném víně / bramborovo-celerové pyré",
-       "price": 175
-      },
-      {
-       "type": "main",
-       "name": "180g Pikantní vepřová jatýrka / jasmínová rýže",
-       "price": 165
-      },
-      {
-       "type": "main",
-       "name": "1ks Pečené králičí stehno / špenát / bramborový knedlík",
-       "price": 175
-      },
-      {
-       "type": "main",
-       "name": "350g Tagliatelle s grilovanou sezónní zeleninou / filírované kuřecí prso",
-       "price": 175
-      },
-      {
-       "type": "weekly",
-       "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
-       "price": 165
-      },
-      {
-       "type": "weekly",
-       "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
-       "price": 165
-      }
-     ]
+    "2026-12-10": {
+     "items": [],
+     "images": [
+      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-06-223325.png",
+      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-06-223709.png"
+     ],
+     "imageOnly": true
     },
-    "2026-12-04": {
-     "items": [
-      {
-       "type": "soup",
-       "name": "Hovězí vývar s masem / vaječnými nudlemi / kořenová zelenina",
-       "price": 45
-      },
-      {
-       "type": "main",
-       "name": "200g Staročeská bašta / kedlubnové zelí / houskový knedlík",
-       "price": 175
-      },
-      {
-       "type": "main",
-       "name": "150g Variace smažených řízečků / mačkaný brambor s máslem / řecký salátek",
-       "price": 175
-      },
-      {
-       "type": "main",
-       "name": "1ks Špíz z vepřové panenky / hranolky / pepřová omáčka",
-       "price": 179
-      },
-      {
-       "type": "main",
-       "name": "150g Kuřecí KUNG PAO / jasmínová rýže",
-       "price": 169
-      },
-      {
-       "type": "weekly",
-       "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
-       "price": 165
-      },
-      {
-       "type": "weekly",
-       "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
-       "price": 165
-      }
-     ]
+    "2026-12-11": {
+     "items": [],
+     "images": [
+      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-06-223331.png",
+      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-06-223709.png"
+     ],
+     "imageOnly": true
     },
     "2026-12-05": {
      "items": [],
@@ -1383,28 +1225,82 @@
        "price": 185
       }
      ]
-    }
-   },
-   "cache": {}
-  },
-  {
-   "id": "hajecek",
-   "sourceUrl": "https://www.cukrarnavhajecku.cz/poledni-menu/",
-   "fetchedAt": "2026-12-04T16:51:03.428Z",
-   "status": "ok",
-   "lastOkAt": "2026-12-04T16:51:03.428Z",
-   "days": {
+    },
+    "2026-11-30": {
+     "items": [
+      {
+       "type": "soup",
+       "name": "Čočková s párkem",
+       "price": 45
+      },
+      {
+       "type": "main",
+       "name": "150g Hovězí STROGANOFF / jasmínová rýže",
+       "price": 175
+      },
+      {
+       "type": "main",
+       "name": "150g Kuřecí nudličky v hořčičné omáčce / bramborové krokety",
+       "price": 175
+      },
+      {
+       "type": "main",
+       "name": "3ks Plněné bramborové knedlíky uzeným masem / kyselé zelí",
+       "price": 169
+      },
+      {
+       "type": "main",
+       "name": "180g Grilovaný filet z lososa / máslová bramborová kaše / fresh salátek s čerstvou zeleninou",
+       "price": 185
+      },
+      {
+       "type": "weekly",
+       "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
+       "price": 165
+      },
+      {
+       "type": "weekly",
+       "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
+       "price": 165
+      }
+     ]
+    },
     "2026-12-01": {
      "items": [
       {
        "type": "soup",
-       "name": "250ml Slepičí vývar s tarhoňou",
-       "price": 35
+       "name": "Vývar z uzených žeber s bramborem / kroupami / kořenová zelenina",
+       "price": 45
       },
       {
        "type": "main",
-       "name": "300g Segedínský guláš, kynuté knedlíky",
-       "price": 150
+       "name": "150g Hovězí maso v křenové omáčce / variace knedlíků",
+       "price": 175
+      },
+      {
+       "type": "main",
+       "name": "150g Smažený holandský řízek / bramborová kaše / kyselá okurka",
+       "price": 169
+      },
+      {
+       "type": "main",
+       "name": "1ks Zapečená pšeničná tortilla s křupavým kuřecím prsem pečeným v trojobalu / čerstvá zelenina / česnekový dip / hranolky",
+       "price": 179
+      },
+      {
+       "type": "main",
+       "name": "350g Špagety CARBONARA / žloutek, pancetta, parmezán / čerstvá petrželka",
+       "price": 165
+      },
+      {
+       "type": "weekly",
+       "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
+       "price": 165
+      },
+      {
+       "type": "weekly",
+       "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
+       "price": 165
       }
      ]
     },
@@ -1412,13 +1308,38 @@
      "items": [
       {
        "type": "soup",
-       "name": "250ml Zeleninový vývar s máslovými krupicovými noky",
+       "name": "Česnečka s chlebovými krutony a sýrem",
        "price": 35
       },
       {
        "type": "main",
-       "name": "300g Kuřecí plátek se šunkou a sýrem, rýže",
-       "price": 155
+       "name": "1ks Španělský ptáček / houskový knedlík X rýže",
+       "price": 179
+      },
+      {
+       "type": "main",
+       "name": "150g Smažené rybí filé s citrónem / máslová bramborová kaše / okurkový salát",
+       "price": 169
+      },
+      {
+       "type": "main",
+       "name": "150g Kuřecí ONDRÁŠ / salát z kyselého zelí",
+       "price": 175
+      },
+      {
+       "type": "main",
+       "name": "350g Zapečené bramborové noky s nudličkami z vepřové panenky / hříbkovou omáčkou / sýrem",
+       "price": 175
+      },
+      {
+       "type": "weekly",
+       "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
+       "price": 165
+      },
+      {
+       "type": "weekly",
+       "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
+       "price": 165
       }
      ]
     },
@@ -1426,13 +1347,38 @@
      "items": [
       {
        "type": "soup",
-       "name": "250ml Frankfurtská polévka",
-       "price": 35
+       "name": "Dršťková",
+       "price": 45
       },
       {
        "type": "main",
-       "name": "300g Čočka s uzeninou, vajíčkem a domácím rozpekem",
-       "price": 150
+       "name": "200g Vepřová líčka na červeném víně / bramborovo-celerové pyré",
+       "price": 175
+      },
+      {
+       "type": "main",
+       "name": "180g Pikantní vepřová jatýrka / jasmínová rýže",
+       "price": 165
+      },
+      {
+       "type": "main",
+       "name": "1ks Pečené králičí stehno / špenát / bramborový knedlík",
+       "price": 175
+      },
+      {
+       "type": "main",
+       "name": "350g Tagliatelle s grilovanou sezónní zeleninou / filírované kuřecí prso",
+       "price": 175
+      },
+      {
+       "type": "weekly",
+       "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
+       "price": 165
+      },
+      {
+       "type": "weekly",
+       "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
+       "price": 165
       }
      ]
     },
@@ -1440,16 +1386,51 @@
      "items": [
       {
        "type": "soup",
-       "name": "250ml Slepičí vývar se strouháním",
-       "price": 35
+       "name": "Hovězí vývar s masem / vaječnými nudlemi / kořenová zelenina",
+       "price": 45
       },
       {
        "type": "main",
-       "name": "300g Vařený špenát, pečená krkovice, bramborové knedlíky",
-       "price": 155
+       "name": "200g Staročeská bašta / kedlubnové zelí / houskový knedlík",
+       "price": 175
+      },
+      {
+       "type": "main",
+       "name": "150g Variace smažených řízečků / mačkaný brambor s máslem / řecký salátek",
+       "price": 175
+      },
+      {
+       "type": "main",
+       "name": "1ks Špíz z vepřové panenky / hranolky / pepřová omáčka",
+       "price": 179
+      },
+      {
+       "type": "main",
+       "name": "150g Kuřecí KUNG PAO / jasmínová rýže",
+       "price": 169
+      },
+      {
+       "type": "weekly",
+       "name": "100g Smažený sýr / vařený brambor X hranolky / naše tatarská omáčka",
+       "price": 165
+      },
+      {
+       "type": "weekly",
+       "name": "1 porce Pečená kuřecí křidýlka ve sweet chilli omáčce / bylinková bageta / jogurtový dip",
+       "price": 165
       }
      ]
-    },
+    }
+   },
+   "cache": {}
+  },
+  {
+   "id": "hajecek",
+   "sourceUrl": "https://www.cukrarnavhajecku.cz/poledni-menu/",
+   "fetchedAt": "2026-12-07T21:41:51.417Z",
+   "status": "ok",
+   "lastOkAt": "2026-12-07T21:41:51.417Z",
+   "days": {
     "2026-11-03": {
      "items": [
       {
@@ -1729,6 +1710,62 @@
        "type": "main",
        "name": "300g Kuřecí směs s kukuřicí a fazolemi, hranolky",
        "price": 150
+      }
+     ]
+    },
+    "2026-12-01": {
+     "items": [
+      {
+       "type": "soup",
+       "name": "250ml Slepičí vývar s tarhoňou",
+       "price": 35
+      },
+      {
+       "type": "main",
+       "name": "300g Segedínský guláš, kynuté knedlíky",
+       "price": 150
+      }
+     ]
+    },
+    "2026-12-02": {
+     "items": [
+      {
+       "type": "soup",
+       "name": "250ml Zeleninový vývar s máslovými krupicovými noky",
+       "price": 35
+      },
+      {
+       "type": "main",
+       "name": "300g Kuřecí plátek se šunkou a sýrem, rýže",
+       "price": 155
+      }
+     ]
+    },
+    "2026-12-03": {
+     "items": [
+      {
+       "type": "soup",
+       "name": "250ml Frankfurtská polévka",
+       "price": 35
+      },
+      {
+       "type": "main",
+       "name": "300g Čočka s uzeninou, vajíčkem a domácím rozpekem",
+       "price": 150
+      }
+     ]
+    },
+    "2026-12-04": {
+     "items": [
+      {
+       "type": "soup",
+       "name": "250ml Slepičí vývar se strouháním",
+       "price": 35
+      },
+      {
+       "type": "main",
+       "name": "300g Vařený špenát, pečená krkovice, bramborové knedlíky",
+       "price": 155
       }
      ]
     },
