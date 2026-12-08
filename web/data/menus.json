@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-07T21:41:51.417Z",
+ "generatedAt": "2026-12-08T20:14:30.533Z",
  "restaurants": [
   {
    "id": "preskovo",
    "sourceUrl": "https://tadyjepreskovo.cz/",
-   "fetchedAt": "2026-12-07T21:41:51.417Z",
+   "fetchedAt": "2026-12-08T20:14:30.533Z",
    "status": "ok",
-   "lastOkAt": "2026-12-07T21:41:51.417Z",
+   "lastOkAt": "2026-12-08T20:14:30.533Z",
    "days": {
     "2026-12-07": {
      "items": [
@@ -377,9 +377,9 @@
   {
    "id": "crossroad",
    "sourceUrl": "https://crossroadrestaurant.cz/",
-   "fetchedAt": "2026-12-07T21:41:51.417Z",
+   "fetchedAt": "2026-12-08T20:14:30.533Z",
    "status": "ok",
-   "lastOkAt": "2026-12-07T21:41:51.417Z",
+   "lastOkAt": "2026-12-08T20:14:30.533Z",
    "days": {
     "2026-12-07": {
      "items": [],
@@ -1427,10 +1427,38 @@
   {
    "id": "hajecek",
    "sourceUrl": "https://www.cukrarnavhajecku.cz/poledni-menu/",
-   "fetchedAt": "2026-12-07T21:41:51.417Z",
+   "fetchedAt": "2026-12-08T20:14:30.533Z",
    "status": "ok",
-   "lastOkAt": "2026-12-07T21:41:51.417Z",
+   "lastOkAt": "2026-12-08T20:14:30.533Z",
    "days": {
+    "2026-12-08": {
+     "items": [],
+     "images": [
+      "https://7ba15f7b7b.clvaw-cdnwnd.com/4c9a253347665455c5d067a206520631/200000618-ab185ab187/Sn%C3%ADmek%20obrazovky%202026-12-08%20063734.png?ph=7ba15f7b7b"
+     ],
+     "imageOnly": true
+    },
+    "2026-12-09": {
+     "items": [],
+     "images": [
+      "https://7ba15f7b7b.clvaw-cdnwnd.com/4c9a253347665455c5d067a206520631/200000618-ab185ab187/Sn%C3%ADmek%20obrazovky%202026-12-08%20063734.png?ph=7ba15f7b7b"
+     ],
+     "imageOnly": true
+    },
+    "2026-12-10": {
+     "items": [],
+     "images": [
+      "https://7ba15f7b7b.clvaw-cdnwnd.com/4c9a253347665455c5d067a206520631/200000618-ab185ab187/Sn%C3%ADmek%20obrazovky%202026-12-08%20063734.png?ph=7ba15f7b7b"
+     ],
+     "imageOnly": true
+    },
+    "2026-12-11": {
+     "items": [],
+     "images": [
+      "https://7ba15f7b7b.clvaw-cdnwnd.com/4c9a253347665455c5d067a206520631/200000618-ab185ab187/Sn%C3%ADmek%20obrazovky%202026-12-08%20063734.png?ph=7ba15f7b7b"
+     ],
+     "imageOnly": true
+    },
     "2026-11-03": {
      "items": [
       {
@@ -1790,7 +1818,8 @@
      "https://7ba15f7b7b.clvaw-cdnwnd.com/4c9a253347665455c5d067a206520631/200000608-eecd2eecd5/Sn%C3%ADmek%20obrazovky%202026-11-05%20200335-6.png?ph=7ba15f7b7b": "2026-11-06",
      "https://7ba15f7b7b.clvaw-cdnwnd.com/4c9a253347665455c5d067a206520631/200000612-33b4b33b4d/Sn%C3%ADmek%20obrazovky%202026-11-18%20075233.png?ph=7ba15f7b7b": "2026-11-18",
      "https://7ba15f7b7b.clvaw-cdnwnd.com/4c9a253347665455c5d067a206520631/200000614-2f7932f795/Sn%C3%ADmek%20obrazovky%202026-11-23%20191524.png?ph=7ba15f7b7b": "2026-11-23",
-     "https://7ba15f7b7b.clvaw-cdnwnd.com/4c9a253347665455c5d067a206520631/200000616-cb329cb32b/Sn%C3%ADmek%20obrazovky%202026-12-01%20103945.png?ph=7ba15f7b7b": "2026-12-02"
+     "https://7ba15f7b7b.clvaw-cdnwnd.com/4c9a253347665455c5d067a206520631/200000616-cb329cb32b/Sn%C3%ADmek%20obrazovky%202026-12-01%20103945.png?ph=7ba15f7b7b": "2026-12-02",
+     "https://7ba15f7b7b.clvaw-cdnwnd.com/4c9a253347665455c5d067a206520631/200000618-ab185ab187/Sn%C3%ADmek%20obrazovky%202026-12-08%20063734.png?ph=7ba15f7b7b": "2026-12-08"
     }
    }
   }
