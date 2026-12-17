@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-16T18:49:19.097Z",
+ "generatedAt": "2026-12-17T09:43:15.671Z",
  "restaurants": [
   {
    "id": "preskovo",
    "sourceUrl": "https://tadyjepreskovo.cz/",
-   "fetchedAt": "2026-12-16T18:49:19.097Z",
+   "fetchedAt": "2026-12-17T09:43:15.671Z",
    "status": "ok",
-   "lastOkAt": "2026-12-16T18:49:19.097Z",
+   "lastOkAt": "2026-12-17T09:43:15.671Z",
    "days": {
     "2026-12-14": {
      "items": [
@@ -380,49 +380,179 @@
   {
    "id": "crossroad",
    "sourceUrl": "https://crossroadrestaurant.cz/",
-   "fetchedAt": "2026-12-16T18:49:19.097Z",
+   "fetchedAt": "2026-12-17T09:43:15.671Z",
    "status": "ok",
-   "lastOkAt": "2026-12-16T18:49:19.097Z",
+   "lastOkAt": "2026-12-17T09:43:15.671Z",
    "days": {
     "2026-12-14": {
-     "items": [],
-     "images": [
-      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-13-195630.png",
-      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-13-195714.png"
-     ],
-     "imageOnly": true
+     "items": [
+      {
+       "type": "soup",
+       "name": "Hovězí vývar s fridátovými nudlemi",
+       "price": 45
+      },
+      {
+       "type": "main",
+       "name": "150g Flamendr guláš / houskový knedlík",
+       "price": 175
+      },
+      {
+       "type": "main",
+       "name": "150g Vepřový vrabec / kyselé zelí / bramborový knedlík",
+       "price": 169
+      },
+      {
+       "type": "main",
+       "name": "1ks Smažený hermelín / vařený brambor / tatarská omáčka",
+       "price": 165
+      },
+      {
+       "type": "main",
+       "name": "1 porce Tortilla plněná kuřecími řízečky / majonézou / rukolou / rajčetem / bramborové chipsy",
+       "price": 175
+      },
+      {
+       "type": "weekly",
+       "name": "300g Čerstvé špagety Aglio olio e peperoncino",
+       "price": 155
+      }
+     ]
     },
     "2026-12-15": {
-     "items": [],
-     "images": [
-      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-13-195643.png",
-      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-13-195714.png"
-     ],
-     "imageOnly": true
+     "items": [
+      {
+       "type": "soup",
+       "name": "Bramboračka",
+       "price": 55
+      },
+      {
+       "type": "main",
+       "name": "150g Hamburská vepřová kýta / houskový knedlík",
+       "price": 169
+      },
+      {
+       "type": "main",
+       "name": "150g Marinovaná krkovička v jogurtu / opečená brambora / máslová kukuřice / dip",
+       "price": 175
+      },
+      {
+       "type": "main",
+       "name": "150g Hovězí nudličky na červeném víně a sezónní zelenině / rýže",
+       "price": 175
+      },
+      {
+       "type": "main",
+       "name": "300g Čerstvé špagety se sušenými rajčaty / smetanou, bílým vínem a grilovanými kousky lososa / parmazán",
+       "price": 185
+      },
+      {
+       "type": "weekly",
+       "name": "300g Čerstvé špagety Aglio olio e peperoncino",
+       "price": 155
+      }
+     ]
     },
     "2026-12-16": {
-     "items": [],
-     "images": [
-      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-13-195651.png",
-      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-13-195714.png"
-     ],
-     "imageOnly": true
+     "items": [
+      {
+       "type": "soup",
+       "name": "Kuřecí vývar s masem / rýží / kořenovou zeleninou",
+       "price": 45
+      },
+      {
+       "type": "main",
+       "name": "150g Španělský ptáček, houskový knedlík / rýže",
+       "price": 179
+      },
+      {
+       "type": "main",
+       "name": "150g Vepřové výpečky / špenát / rolovaný bramborový knedlík",
+       "price": 169
+      },
+      {
+       "type": "main",
+       "name": "400g Boloňské LASAGNE",
+       "price": 175
+      },
+      {
+       "type": "main",
+       "name": "150g Kuřecí špíz se zeleninou / gratinovaný brambor",
+       "price": 175
+      },
+      {
+       "type": "weekly",
+       "name": "300g Čerstvé špagety Aglio olio e peperoncino",
+       "price": 155
+      }
+     ]
     },
     "2026-12-17": {
-     "items": [],
-     "images": [
-      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-13-195659.png",
-      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-13-195714.png"
-     ],
-     "imageOnly": true
+     "items": [
+      {
+       "type": "soup",
+       "name": "Dršťková",
+       "price": 45
+      },
+      {
+       "type": "main",
+       "name": "1ks Králičí stehno na Moravance / bramborový knedlík",
+       "price": 175
+      },
+      {
+       "type": "main",
+       "name": "150g Játra na slanině / rýže",
+       "price": 155
+      },
+      {
+       "type": "main",
+       "name": "180g Vepřová panenka s omáčkou z hlívy ústřičné / bramborové krokety",
+       "price": 185
+      },
+      {
+       "type": "main",
+       "name": "420g Dukátové buchtičky s vanilkovým krémem / čerstvé ovoce",
+       "price": 145
+      },
+      {
+       "type": "weekly",
+       "name": "300g Čerstvé špagety Aglio olio e peperoncino",
+       "price": 155
+      }
+     ]
     },
     "2026-12-18": {
-     "items": [],
-     "images": [
-      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-13-195706.png",
-      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/Snimek-obrazovky-2026-12-13-195714.png"
-     ],
-     "imageOnly": true
+     "items": [
+      {
+       "type": "soup",
+       "name": "Hovězí vývar s játrovými knedlíčky / kořenovou zeleninou",
+       "price": 45
+      },
+      {
+       "type": "main",
+       "name": "150g Znojemská hovězí pečeně / houskový knedlík X rýže",
+       "price": 175
+      },
+      {
+       "type": "main",
+       "name": "500g Pikantní kuřecí křidélka / pita chléb / salát COLESLAW",
+       "price": 155
+      },
+      {
+       "type": "main",
+       "name": "150g Plněné masové koule / bramborová kaše / zelenina",
+       "price": 169
+      },
+      {
+       "type": "main",
+       "name": "350g Bramborové noky s nudličkami z vepřové panenky / smetanová omáčka z hub",
+       "price": 179
+      },
+      {
+       "type": "weekly",
+       "name": "300g Čerstvé špagety Aglio olio e peperoncino",
+       "price": 155
+      }
+     ]
     },
     "2026-12-12": {
      "items": [],
@@ -1430,37 +1560,65 @@
   {
    "id": "hajecek",
    "sourceUrl": "https://www.cukrarnavhajecku.cz/poledni-menu/",
-   "fetchedAt": "2026-12-16T18:49:19.097Z",
+   "fetchedAt": "2026-12-17T09:43:15.671Z",
    "status": "ok",
-   "lastOkAt": "2026-12-16T18:49:19.097Z",
+   "lastOkAt": "2026-12-17T09:43:15.671Z",
    "days": {
     "2026-12-15": {
-     "items": [],
-     "images": [
-      "https://7ba15f7b7b.clvaw-cdnwnd.com/4c9a253347665455c5d067a206520631/200000620-b5789b578a/Sn%C3%ADmek%20obrazovky%202026-12-15%20065824.png?ph=7ba15f7b7b"
-     ],
-     "imageOnly": true
+     "items": [
+      {
+       "type": "soup",
+       "name": "250ml Dřevorubecká bramboračka",
+       "price": 35
+      },
+      {
+       "type": "main",
+       "name": "300g Sekaná s bramborovou kaší, okurkový salát",
+       "price": 155
+      }
+     ]
     },
     "2026-12-16": {
-     "items": [],
-     "images": [
-      "https://7ba15f7b7b.clvaw-cdnwnd.com/4c9a253347665455c5d067a206520631/200000620-b5789b578a/Sn%C3%ADmek%20obrazovky%202026-12-15%20065824.png?ph=7ba15f7b7b"
-     ],
-     "imageOnly": true
+     "items": [
+      {
+       "type": "soup",
+       "name": "250ml Slepičí vývar s nudličkami",
+       "price": 35
+      },
+      {
+       "type": "main",
+       "name": "300g Vepřová kýta na paprice, kynuté knedlíky",
+       "price": 150
+      }
+     ]
     },
     "2026-12-17": {
-     "items": [],
-     "images": [
-      "https://7ba15f7b7b.clvaw-cdnwnd.com/4c9a253347665455c5d067a206520631/200000620-b5789b578a/Sn%C3%ADmek%20obrazovky%202026-12-15%20065824.png?ph=7ba15f7b7b"
-     ],
-     "imageOnly": true
+     "items": [
+      {
+       "type": "soup",
+       "name": "250ml Cibulačka, krutony",
+       "price": 35
+      },
+      {
+       "type": "main",
+       "name": "300g Kuřecí plátek na žampionech, rýže",
+       "price": 150
+      }
+     ]
     },
     "2026-12-18": {
-     "items": [],
-     "images": [
-      "https://7ba15f7b7b.clvaw-cdnwnd.com/4c9a253347665455c5d067a206520631/200000620-b5789b578a/Sn%C3%ADmek%20obrazovky%202026-12-15%20065824.png?ph=7ba15f7b7b"
-     ],
-     "imageOnly": true
+     "items": [
+      {
+       "type": "soup",
+       "name": "250ml Dýňová polévka, krutony",
+       "price": 35
+      },
+      {
+       "type": "main",
+       "name": "300g Vepřový steak s grilovanou zeleninou a vařenými bramborami, česnekový dip",
+       "price": 155
+      }
+     ]
     },
     "2026-11-03": {
      "items": [
@@ -1810,6 +1968,20 @@
       {
        "type": "main",
        "name": "300g Katův šleh, hranolky",
+       "price": 150
+      }
+     ]
+    },
+    "2026-12-19": {
+     "items": [
+      {
+       "type": "soup",
+       "name": "250ml Čočková polévka",
+       "price": 35
+      },
+      {
+       "type": "main",
+       "name": "300g Langoše",
        "price": 150
       }
      ]

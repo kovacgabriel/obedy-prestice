@@ -352,6 +352,76 @@
      "price": 150
     }
    ]
+  },
+  "2026-12-15": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "250ml Dřevorubecká bramboračka",
+     "price": 35
+    },
+    {
+     "type": "main",
+     "name": "300g Sekaná s bramborovou kaší, okurkový salát",
+     "price": 155
+    }
+   ]
+  },
+  "2026-12-16": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "250ml Slepičí vývar s nudličkami",
+     "price": 35
+    },
+    {
+     "type": "main",
+     "name": "300g Vepřová kýta na paprice, kynuté knedlíky",
+     "price": 150
+    }
+   ]
+  },
+  "2026-12-17": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "250ml Cibulačka, krutony",
+     "price": 35
+    },
+    {
+     "type": "main",
+     "name": "300g Kuřecí plátek na žampionech, rýže",
+     "price": 150
+    }
+   ]
+  },
+  "2026-12-18": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "250ml Dýňová polévka, krutony",
+     "price": 35
+    },
+    {
+     "type": "main",
+     "name": "300g Vepřový steak s grilovanou zeleninou a vařenými bramborami, česnekový dip",
+     "price": 155
+    }
+   ]
+  },
+  "2026-12-19": {
+   "items": [
+    {
+     "type": "soup",
+     "name": "250ml Čočková polévka",
+     "price": 35
+    },
+    {
+     "type": "main",
+     "name": "300g Langoše",
+     "price": 150
+    }
+   ]
   }
  }
 }
