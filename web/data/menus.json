@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-21T17:48:26.049Z",
+ "generatedAt": "2026-12-22T15:44:36.251Z",
  "restaurants": [
   {
    "id": "preskovo",
    "sourceUrl": "https://tadyjepreskovo.cz/",
-   "fetchedAt": "2026-12-21T17:48:26.049Z",
+   "fetchedAt": "2026-12-22T15:44:36.251Z",
    "status": "ok",
-   "lastOkAt": "2026-12-21T17:48:26.049Z",
+   "lastOkAt": "2026-12-22T15:44:36.251Z",
    "days": {
     "2026-12-21": {
      "items": [
@@ -222,9 +222,9 @@
   {
    "id": "crossroad",
    "sourceUrl": "https://crossroadrestaurant.cz/",
-   "fetchedAt": "2026-12-21T17:48:26.049Z",
+   "fetchedAt": "2026-12-22T15:44:36.251Z",
    "status": "ok",
-   "lastOkAt": "2026-12-21T17:48:26.049Z",
+   "lastOkAt": "2026-12-22T15:44:36.251Z",
    "days": {
     "2026-12-24": {
      "items": [],
@@ -1395,9 +1395,9 @@
   {
    "id": "hajecek",
    "sourceUrl": "https://www.cukrarnavhajecku.cz/poledni-menu/",
-   "fetchedAt": "2026-12-21T17:48:26.049Z",
+   "fetchedAt": "2026-12-22T15:44:36.251Z",
    "status": "ok",
-   "lastOkAt": "2026-12-21T17:48:26.049Z",
+   "lastOkAt": "2026-12-22T15:44:36.251Z",
    "days": {
     "2026-12-22": {
      "items": [],
