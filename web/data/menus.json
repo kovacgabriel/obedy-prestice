@@ -1,13 +1,12 @@
 {
- "generatedAt": "2026-12-31T16:15:30.613Z",
+ "generatedAt": "2027-01-01T16:32:16.608Z",
  "restaurants": [
   {
    "id": "preskovo",
    "sourceUrl": "https://tadyjepreskovo.cz/",
-   "fetchedAt": "2026-12-31T16:15:30.613Z",
-   "status": "error",
-   "error": "fetch failed",
-   "lastOkAt": "2026-12-29T16:24:12.291Z",
+   "fetchedAt": "2027-01-01T16:32:16.608Z",
+   "status": "ok",
+   "lastOkAt": "2027-01-01T16:32:16.608Z",
    "days": {
     "2026-12-28": {
      "items": [
@@ -302,20 +301,166 @@
        "tags": []
       }
      ]
+    },
+    "2027-01-01": {
+     "items": [
+      {
+       "type": "soup",
+       "name": "Novoroční česnečka s uzeným masem, brambory, sýrem a majoránkou, opečené chlebové krutony",
+       "price": 69,
+       "allergens": [
+        "1",
+        "7"
+       ],
+       "tags": []
+      },
+      {
+       "type": "main",
+       "name": "Čočka na kyselo, sázená vejce, restovaná cibulka, nakládaná okurka",
+       "price": 175,
+       "allergens": [
+        "1",
+        "3"
+       ],
+       "tags": []
+      },
+      {
+       "type": "main",
+       "name": "Čočka na kyselo, grilovaná štýrská klobása, restovaná cibulka, nakládaná okurka",
+       "price": 199,
+       "allergens": [
+        "1"
+       ],
+       "tags": []
+      },
+      {
+       "type": "main",
+       "name": "Pečená masitá žebra z Přeštíka v BBQ marinádě, čerstvě strouhaný křen, domácí čalamáda, hořčice, chléb",
+       "price": 295,
+       "allergens": [
+        "1",
+        "7",
+        "10"
+       ],
+       "tags": []
+      }
+     ]
+    },
+    "2027-01-02": {
+     "items": [
+      {
+       "type": "soup",
+       "name": "Novoroční česnečka s uzeným masem, brambory, sýrem a majoránkou, opečené chlebové krutony",
+       "price": 69,
+       "allergens": [
+        "1",
+        "7"
+       ],
+       "tags": []
+      },
+      {
+       "type": "main",
+       "name": "Čočka na kyselo, sázená vejce, restovaná cibulka, nakládaná okurka",
+       "price": 175,
+       "allergens": [
+        "1",
+        "3"
+       ],
+       "tags": []
+      },
+      {
+       "type": "main",
+       "name": "Čočka na kyselo, grilovaná štýrská klobása, restovaná cibulka, nakládaná okurka",
+       "price": 199,
+       "allergens": [
+        "1"
+       ],
+       "tags": []
+      },
+      {
+       "type": "main",
+       "name": "Pečená masitá žebra z Přeštíka v BBQ marinádě, čerstvě strouhaný křen, domácí čalamáda, hořčice, chléb",
+       "price": 295,
+       "allergens": [
+        "1",
+        "7",
+        "10"
+       ],
+       "tags": []
+      }
+     ]
+    },
+    "2027-01-03": {
+     "items": [
+      {
+       "type": "soup",
+       "name": "Novoroční česnečka s uzeným masem, brambory, sýrem a majoránkou, opečené chlebové krutony",
+       "price": 69,
+       "allergens": [
+        "1",
+        "7"
+       ],
+       "tags": []
+      },
+      {
+       "type": "main",
+       "name": "Čočka na kyselo, sázená vejce, restovaná cibulka, nakládaná okurka",
+       "price": 175,
+       "allergens": [
+        "1",
+        "3"
+       ],
+       "tags": []
+      },
+      {
+       "type": "main",
+       "name": "Čočka na kyselo, grilovaná štýrská klobása, restovaná cibulka, nakládaná okurka",
+       "price": 199,
+       "allergens": [
+        "1"
+       ],
+       "tags": []
+      },
+      {
+       "type": "main",
+       "name": "Pečená masitá žebra z Přeštíka v BBQ marinádě, čerstvě strouhaný křen, domácí čalamáda, hořčice, chléb",
+       "price": 295,
+       "allergens": [
+        "1",
+        "7",
+        "10"
+       ],
+       "tags": []
+      }
+     ]
     }
    }
   },
   {
    "id": "crossroad",
    "sourceUrl": "https://crossroadrestaurant.cz/",
-   "fetchedAt": "2026-12-31T16:15:30.613Z",
+   "fetchedAt": "2027-01-01T16:32:16.608Z",
    "status": "ok",
-   "lastOkAt": "2026-12-31T16:15:30.613Z",
+   "lastOkAt": "2027-01-01T16:32:16.608Z",
    "days": {
     "2026-12-31": {
      "items": [],
      "images": [
       "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/2-2.png"
+     ],
+     "imageOnly": true
+    },
+    "2027-01-02": {
+     "items": [],
+     "images": [
+      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/2-3.png"
+     ],
+     "imageOnly": true
+    },
+    "2027-01-03": {
+     "items": [],
+     "images": [
+      "https://crossroadrestaurant.cz/wp-content/uploads/2026/12/2-3.png"
      ],
      "imageOnly": true
     },
@@ -1481,9 +1626,9 @@
   {
    "id": "hajecek",
    "sourceUrl": "https://www.cukrarnavhajecku.cz/poledni-menu/",
-   "fetchedAt": "2026-12-31T16:15:30.613Z",
+   "fetchedAt": "2027-01-01T16:32:16.608Z",
    "status": "ok",
-   "lastOkAt": "2026-12-31T16:15:30.613Z",
+   "lastOkAt": "2027-01-01T16:32:16.608Z",
    "days": {
     "2026-11-03": {
      "items": [
